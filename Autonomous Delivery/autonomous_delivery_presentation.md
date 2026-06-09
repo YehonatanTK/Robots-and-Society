@@ -16,7 +16,7 @@ style: |
     padding: 52px 64px;
   }
 
-  h1 {
+  h1 {  
     font-size: 1.85em;
     color: #1A2540;
     margin-bottom: 0.3em;
