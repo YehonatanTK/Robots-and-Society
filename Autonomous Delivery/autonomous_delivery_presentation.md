@@ -16,7 +16,7 @@ style: |
     padding: 52px 64px;
   }
 
-  h1 {  
+  h1 {
     font-size: 1.85em;
     color: #1A2540;
     margin-bottom: 0.3em;
@@ -138,13 +138,8 @@ style: |
     box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
   }
 
-  .text-panel h1 {
-    color: #FBCA6B;
-  }
-
-  .text-panel h2 {
-    color: #2AB7B0;
-  }
+  .text-panel h1 { color: #FBCA6B; }
+  .text-panel h2 { color: #2AB7B0; }
 
   .hero-panel {
     background: linear-gradient(135deg, rgba(17, 19, 24, 0.94), rgba(26, 37, 64, 0.82));
@@ -155,14 +150,20 @@ style: |
     box-shadow: 0 20px 50px rgba(0, 0, 0, 0.40);
   }
 
-  .hero-panel h1 {
+  .hero-panel h1 { color: #FBCA6B; font-size: 2em; }
+  .hero-panel h2 { color: #2AB7B0; font-size: 1.1em; }
+
+  .hero-panel strong,
+  .text-panel strong,
+  .card-dark strong,
+  .dark-slide strong {
     color: #FBCA6B;
-    font-size: 2em;
   }
 
-  .hero-panel h2 {
-    color: #2AB7B0;
-    font-size: 1.1em;
+  .hero-panel blockquote,
+  .text-panel blockquote,
+  .card-dark blockquote {
+    color: #FFFFFF;
   }
 
   .grid-2 {
@@ -191,15 +192,8 @@ style: |
     margin-bottom: 4px;
   }
 
-  .tag-teal {
-    background: #2AB7B0;
-    color: #111318;
-  }
-
-  .tag-orange {
-    background: #F5A623;
-    color: #111318;
-  }
+  .tag-teal { background: #2AB7B0; color: #111318; }
+  .tag-orange { background: #F5A623; color: #111318; }
 
   .light-panel {
     background: rgba(255, 255, 255, 0.92);
@@ -231,14 +225,6 @@ style: |
     margin-top: 4px;
   }
 
-  .research-axis {
-    display: flex;
-    gap: 12px;
-    flex-wrap: wrap;
-    margin-top: 18px;
-    justify-content: flex-start;
-  }
-
   .axis-pill {
     background: #1A2540;
     color: #FFFFFF;
@@ -268,26 +254,11 @@ style: |
     font-size: 13px;
     color: #8B929E;
   }
-
-  .hero-panel strong,
-  .text-panel strong,
-  .card-dark strong,
-  .dark-slide strong {
-    color: #FBCA6B; 
-  }
-
-  .hero-panel blockquote,
-  .text-panel blockquote,
-  .card-dark blockquote {
-    color: #FFFFFF; 
-  }
-
-  
 ---
 
 <!-- שקף 1: פתיחה -->
 
-![bg brightness:0.38](./images/robot_sidewalk_city.png)
+![bg brightness:0.68](./images/robot_sidewalk_city.png)
 
 <div class="hero-panel">
 
@@ -299,57 +270,96 @@ style: |
 
 <br>
 
-<span style="font-size:0.78em; color:#8B929E;">קורס רובוטים וחברה | יוני 2026</span>
+<span style="font-size:0.78em; color:#8B929E;"> רובוטים ותחבורה | אוטומציה של תהליכי שילוח  </span>
 
 </div>
 
 <!--
 הערות דובר:
-פתחו בשאלה זו כדי ליצור עניין מיידי. הרעיון הוא לא להציג את הטכנולוגיה כפתרון קסם, אלא לעורר את הדילמה מהתחלה. הדגישו שהמצגת תבחן גם את הצד המבטיח וגם את המחיר החברתי. המעבר לשקף הבא: "כדי להבין את הדילמה והמניע למחקר, בואו נציג קודם את אתגר ה-Last-Mile ואת מה שהספרות מציעה כיום."
+פתחו בשאלה כדי ליצור עניין מיידי. הרעיון הוא לא להציג את הטכנולוגיה כפתרון קסם, אלא לעורר את הדילמה מהתחלה. הדגישו שהמצגת תבחן גם את הצד המבטיח וגם את המחיר החברתי. המעבר: "כדי להבין את הדילמה, בואו נתחיל עם הבסיס."
 -->
 
 ---
 
-<!-- שקף 2: רקע וסקירת ספרות מאוחדת -->
+<!-- שקף 2: רקע -->
 
-## רקע וסקירת ספרות: אתגר ה-Last-Mile
+## מהו משלוח אוטונומי לצרכן הסופי?
 
-**Last-Mile Delivery** הוא השלב היקר והמורכב ביותר בשרשרת האספקה, האחראי לכ-**53% מעלות המשלוח הכוללת** <span class="source-ref">(ADSL Review, 2023)</span>. הספרות מציעה שלושה פתרונות אוטונומיים מרכזיים:
+**Last-Mile Delivery**: השלב האחרון בשרשרת האספקה, ממחסן או ממרכז חלוקה אל הלקוח.
 
 <div class="grid-3">
 
 <div class="card-teal">
 <h3>🤖 רובוטי מדרכה</h3>
-<p style="font-size:0.75em; margin-bottom: 6px;">כלי רכב זעירים הנוסעים על מדרכות. מתאימים למרחקים קצרים באזורים עירוניים מתוכננים.</p>
+<p style="font-size:0.85em;">כלי רכב קטנים הנוסעים על מדרכות, מתאימים לאזורים עירוניים ולמרחקים קצרים.</p>
 <p class="source-ref">Alverhed et al., 2024</p>
 </div>
 
 <div class="card-teal">
 <h3>🚁 רחפני שילוח</h3>
-<p style="font-size:0.75em; margin-bottom: 6px;">משלוח אווירי מהיר העוקף פקקים. מתאימים למשקל קל (<2 ק"ג) ולאזורים מרוחקים.</p>
-<p class="source-ref">Stolaroff et al., 2023</p>
+<p style="font-size:0.85em;">מתאימים למשלוחים מהירים ולאזורים מרוחקים, עוקפים פקקים ומקצרים את זמן האספקה.</p>
+<p class="source-ref">Raghunatha et al., 2023</p>
 </div>
 
 <div class="card-teal">
-<h3>🏥 יישומים רפואיים</h3>
-<p style="font-size:0.75em; margin-bottom: 6px;">מקרה בוחן מוביל (מנות דם, ציוד חירום). הערך המציל חיים מצדיק את עלויות הטכנולוגיה.</p>
-<p class="source-ref">Kneeskern et al., 2024</p>
+<h3>🚐 רכבי משלוח אוטונומיים</h3>
+<p style="font-size:0.85em;">רכבים קטנים ובינוניים בעלי ניווט עצמאי, המתאימים ללוגיסטיקה של נפחים גדולים.</p>
+<p class="source-ref">Engesser et al., 2023</p>
 </div>
 
 </div>
 
-<blockquote style="margin-top: 12px; font-size: 0.82em;">
-המחקרים העדכניים מצביעים על כך שהמעבר לבחינה מעשית של הכלים הללו מעלה שאלות מורכבות. מכאן נולדה שאלת המחקר שלנו.
-</blockquote>
+<br>
+
+<div style="background:#ECEEF2; padding:14px 20px; border-radius:10px; font-size:0.82em; color:#3D4451;">
+💡 ה-Last Mile הוא אחד השלבים היקרים והמורכבים ביותר בשרשרת האספקה, ולכן השלב המועדף לאוטומציה <span class="source-ref">&nbsp;&nbsp;(Engesser et al., 2023)</span>
+</div>
 
 <!--
 הערות דובר:
-הסבירו שה-Last Mile הוא לא רק הקילומטרים האחרונים, אלא צוואר הבקבוק הכלכלי של עולם הלוגיסטיקה. שלושת המקורות המובילים מציגים את הכלים העיקריים המוצעים כיום, ובעוד שהטכנולוגיה קיימת, הספרות כבר לא עוסקת רק בשאלה "איך לבנות רובוט", אלא בשאלות הרחבות יותר של יעילות, עלות, קיימות והשפעה חברתית. המעבר לשקף הבא: "מתוך האתגר הזה, הגדרנו את שאלת המחקר שלנו."
+ה-Last Mile הוא לא רק הקילומטרים האחרונים, הוא גם הקטע היקר והמורכב ביותר לוגיסטית. זה המקום שבו האינטראקציה עם הציבור, הרחובות, הבניינים והאנשים הכי אינטנסיבית. המעבר: "כעת נראה מה הספרות המחקרית אומרת על שלושת הכיוונים האלה."
 -->
 
 ---
 
-<!-- שקף 3: שאלת המחקר -->
+<!-- שקף 3: סקירת מחקרים -->
+
+![bg brightness:0.78](./images/medical_drone.png)
+
+<div style="width:52%; margin-left:40px; margin-right:auto; padding-top:0;">
+
+## סקירת מחקרים עדכניים
+
+<div style="width:100%; margin:0;">
+
+<div class="card" style="margin-bottom:8px; padding:14px 22px;">
+<h3>🤖 רובוטי מדרכה &nbsp;<span class="source-ref">Alverhed et al., 2024</span></h3>
+<p style="font-size:0.78em; line-height:1.35; margin:0;">מתאימים לקמפוסים ושכונות מתוכננות. מגבלות עיקריות: מדרכות חסומות, צפיפות הולכי רגל ותנאי מזג אוויר. ביצועים טובים כשהמסלול ידוע וחוזרני.</p>
+</div>
+
+<div class="card" style="margin-bottom:8px; padding:14px 22px;">
+<h3>✈️ רחפני שילוח &nbsp;<span class="source-ref">Raghunatha et al., 2023</span></h3>
+<p style="font-size:0.78em; line-height:1.35; margin:0;">עוקפים פקקים ומתאימים לאזורים מרוחקים. מוגבלים על ידי מזג אוויר, רגולציה, משקל מרבי וחששות בטיחות וקבלה ציבורית.</p>
+</div>
+
+<div class="card" style="padding:14px 22px;">
+<h3>🏥 משלוחים רפואיים &nbsp;<span class="source-ref">Campbell et al., 2024</span></h3>
+<p style="font-size:0.78em; line-height:1.35; margin:0;">יישום מוביל הכולל תרופות, מנות דם וציוד חירום. הספרות מבחינה בין משלוחים דחופים למשלוחים שאינם דחופים, שמטרתם חיזוק עמידות שרשרת האספקה.</p>
+</div>
+
+</div>
+
+</div>
+
+<!--
+הערות דובר:
+לפני שנציג את הזרמים, מילה על המתודולוגיה: סקרנו מאגרי מידע אקדמיים מובילים והתמקדנו במאמרי ליבה מהשנים 2023-2024 שבוחנים במקביל את ההיבטים התפעוליים והחברתיים.
+הציגו את שלושת הזרמים. הדגישו שכל טכנולוגיה מתאימה לתרחיש שונה. המעבר: "מתוך הרקע והספרות, ננסח את שאלת המחקר שלנו."
+-->
+
+---
+
+<!-- שקף 4: שאלת המחקר -->
 
 <div style="max-width:100%; text-align:center; padding-top:10px;">
 
@@ -357,14 +367,12 @@ style: |
 
 <div style="background:#1A2540; color:#FFFFFF; padding:24px 36px; border-radius:20px; margin:0 auto; max-width:88%; box-shadow:0 16px 40px rgba(0,0,0,0.18);">
 <p style="font-size:1.05em; line-height:1.7; margin:0;">
-עד כמה משלוחים אוטונומיים משפרים את <strong style="color:#5EE3DB;">היעילות</strong>, ה<strong style="color:#5EE3DB;">עלות</strong> וה<strong style="color:#5EE3DB;">קיימות</strong> של משלוחים לצרכן הסופי לעומת שליחים אנושיים, ומהן ה<strong style="color:#F5A623;">השלכות האתיות</strong> וה<strong style="color:#F5A623;">תעסוקתיות</strong>?
+עד כמה משלוחים אוטונומיים תורמים ל<strong style="color:#5EE3DB;">יעילות</strong>, לחיסכון ב<strong style="color:#5EE3DB;">עלויות</strong> ול<strong style="color:#5EE3DB;">קיימות</strong> של משלוחים לצרכן הסופי לעומת שליחים אנושיים, ומהן ה<strong style="color:#F5A623;">השלכות האתיות</strong> וה<strong style="color:#F5A623;">תעסוקתיות</strong>?
 </p>
 </div>
 
-<!-- שימוש בגריד הקיים להפרדה ברורה בין שני עולמות התוכן -->
 <div class="grid-2" style="max-width:88%; margin:24px auto 0 auto; text-align:right;">
 
-  <!-- עמודה 1: היבטים תפעוליים וסביבתיים -->
   <div style="background: rgba(42, 183, 176, 0.05); padding: 16px 20px; border-radius: 12px; border-right: 4px solid #2AB7B0; box-shadow: 0 4px 12px rgba(0,0,0,0.02);">
     <h4 style="color: #1A2540; margin: 0 0 12px 0; font-size: 0.85em; font-weight: 700;">⚙️ היבטים תפעוליים וסביבתיים</h4>
     <div style="display: flex; gap: 8px; flex-wrap: wrap;">
@@ -374,7 +382,6 @@ style: |
     </div>
   </div>
 
-  <!-- עמודה 2: היבטים חברתיים ואתיים -->
   <div style="background: rgba(245, 166, 35, 0.05); padding: 16px 20px; border-radius: 12px; border-right: 4px solid #F5A623; box-shadow: 0 4px 12px rgba(0,0,0,0.02);">
     <h4 style="color: #F5A623; margin: 0 0 12px 0; font-size: 0.85em; font-weight: 700;">👥 השלכות חברתיות ואנושיות</h4>
     <div style="display: flex; gap: 8px; flex-wrap: wrap;">
@@ -387,83 +394,89 @@ style: |
 
 </div>
 
-
 <!--
 הערות דובר:
-הקריאו את שאלת המחקר בקול ועצרו רגע. הדגישו שהמצגת בוחנת את שני עולמות התוכן: מצד אחד, ההיבטים התפעוליים והסביבתיים הניתנים למדידה ישירה, ומצד שני, הדילמות האנושיות והאתיות של שילוב רובוטים במרחב הציבורי. המעבר: "כדי להשיב על השאלה הזו, בואו נצלול לממצאי המחקרים ונראה איפה הטכנולוגיה הזו עובדת ואיפה פחות."
+הקריאו את שאלת המחקר בקול ועצרו רגע. הדגישו את ההפרדה בין שתי הקבוצות: מצד אחד, שלושה צירים תפעוליים וסביבתיים הניתנים למדידה, ומצד שני, שתי השלכות אנושיות שקשות יותר לכימות אך קריטיות לא פחות. המצגת תעקוב אחר ההפרדה הזו לכל אורכה. המעבר: "בואו נצלול לממצאים."
 -->
 
 ---
 
-<!-- שקף 4: ממצאים משולבים, איפה זה עובד -->
+<!-- שקף 5: ממצאים — היבטים תפעוליים וסביבתיים -->
 
-![bg right:40% brightness:0.85](./images/robot_sidewalk_person.png)
+![bg brightness:0.75](./images/robot_sidewalk_person.png)
 
 ## ממצאים: איפה זה עובד ואיפה לא?
 
-<div class="grid-2">
-
-<div class="card-teal">
+<div class="grid-2" style="width:98%; margin:20px auto 0 auto;">
+<div class="card-teal" style="position:relative; padding-bottom:65px;">
 <h3 style="color:#2AB7B0;">✅ עובד טוב</h3>
 <ul style="font-size:0.82em;">
 <li>קמפוסים ושכונות מתוכננות</li>
-<li>אזורים כפריים ומרוחקים</li>
+<li>אזורים עם תשתית מתאימה ורגולציה ברורה</li>
 <li>משלוחים רפואיים דחופים</li>
-<li>נפח הזמנות גבוה וחוזרני</li>
-<li>מסלולים ידועים ורצפי שטח</li>
+<li>מקרים שבהם זמן האספקה קריטי</li>
+<li>מסלולים ידועים וחוזרניים</li>
 </ul>
+<p class="source-ref" style="position:absolute; bottom:10px; left:5px; right:5px; text-align:center; margin:0;">
+Alverhed et al., 2024;&nbsp; Campbell et al., 2024;&nbsp;
+Raghunatha et al., 2023
+</p>
 </div>
 
-<div class="card-orange">
+<div class="card-orange" style="position:relative; padding-bottom:65px;">
 <h3 style="color:#E8690A;">⚠️ עובד פחות טוב</h3>
 <ul style="font-size:0.82em;">
-<li>רחובות צפופים ומדרכות חסומות</li>
-<li>בניינים עם מדרגות או מנעולים</li>
-<li>מזג אוויר קיצוני</li>
-<li>משלוחים כבדים או מורכבים</li>
-<li>אזורים ללא רגולציה ברורה</li>
+<li>מדרכות צפופות, חסומות או בלתי נגישות</li>
+<li>סביבות עם צפיפות הולכי רגל גבוהה</li>
+<li>קבלה ציבורית נמוכה, מזג אוויר קשה או רגולציה חסרה</li>
+<li>משלוחים כבדים או רב-יעדיים</li>
 </ul>
+<p class="source-ref" style="position:absolute; bottom:10px; left:5px; right:5px; text-align:center; margin:0;">
+Alverhed et al., 2024;&nbsp; Raghunatha et al., 2023;&nbsp;
+Engesser et al., 2023
+</p>
 </div>
 
 </div>
 
 <div style="background:#ECEEF2; padding:12px 18px; border-radius:10px; font-size:0.8em; margin-top:14px;">
-📌 סקירת 62 מקורות מצאה שרוב הניסויים המוצלחים בוצעו בסביבות מבוקרות ומוגדרות מראש <span class="source-ref">(ADSL Review, 2023)</span>
+📌 הצלחת הפריסה תלויה בהתאמה בין הטכנולוגיה, התשתית, הרגולציה וקבלת הציבור <span class="source-ref">(Alverhed et al., 2024; Engesser et al., 2023)</span>
 </div>
 
 <!--
 הערות דובר:
-הציגו את הממצאים המרכזיים. הדגישו שאין פתרון קסם אחד שמתאים לכל מקום. המחקר הראה שכשלים נובעים בעיקר מסביבות פריסה לא מתאימות (כמו מדרכות לא נגישות או מזג אוויר סוער). המעבר: "כעת, בואו נפרק את השפעות הטכנולוגיה לפי שלושת המדדים התפעוליים: יעילות, עלות וקיימות."
+הדגישו שאין פתרון אחד שמתאים לכולם. הצלחת הפריסה תלויה בהתאמה בין הטכנולוגיה, התשתית, הרגולציה וקבלת הציבור. המעבר: "מעבר לשאלה 'היכן זה עובד', יש שאלה כלכלית וסביבתית: האם זה באמת יעיל ומשתלם?"
 -->
 
 ---
 
-<!-- שקף 5: יעילות, עלות וקיימות -->
+<!-- שקף 6: יעילות, עלות וקיימות -->
 
 ## יעילות, עלות וקיימות: תמונה מאוזנת
 
 <div class="grid-2">
 
-<div style="background:#F7F8FA; border:2px solid #2AB7B0; padding:18px 22px; border-radius:14px;">
+<div style="background:#F7F8FA; border:2px solid #2AB7B0; padding:18px 22px 65px 22px; border-radius:14px; position:relative;">
 <h3 style="color:#1A2540; margin-bottom:10px;">💚 פוטנציאל</h3>
 <ul style="font-size:0.82em;">
-<li>זמינות 24/7 ללא עייפות</li>
-<li>הפחתת עלויות עבודה בטווח הארוך</li>
-<li>רחפן חשמלי: פחות CO₂ מרכב בנפח משלוחים גבוה</li>
-<li>עקיפת פקקים, חיסכון בזמן</li>
+<li>זמינות תפעולית 24/7 ללא עייפות</li>
+<li>הפחתת התלות בכוח אדם והיענות למחסור בשליחים</li>
+<li>הפעלה חשמלית מפחיתה פליטות ביחס לרכבי דיזל</li>
+<li>עקיפת פקקים וקיצור זמני אספקה בתרחישים מתאימים</li>
 </ul>
-<p class="source-ref">Stolaroff et al., 2023</p>
+<p class="source-ref" style="position:absolute; bottom:10px; left:5px; right:5px; text-align:center; margin:0;">Raghunatha et al., 2023; Engesser et al., 2023</p>
 </div>
 
-<div style="background:#F7F8FA; border:2px solid #E8690A; padding:18px 22px; border-radius:14px;">
+<div style="background:#F7F8FA; border:2px solid #E8690A; padding:18px 22px 65px 22px; border-radius:14px; position:relative;">
 <h3 style="color:#1A2540; margin-bottom:10px;">🔴 מגבלות ועלויות נסתרות</h3>
 <ul style="font-size:0.82em;">
-<li>השקעת הקמה גבוהה מאוד</li>
-<li>תחזוקה, ביטוח, פיקוח מרחוק</li>
-<li>ייצור וטעינת סוללות: עלות סביבתית נוספת</li>
+<li>השקעת הקמה ותשתית גבוהה</li>
+<li>תחזוקה ופיקוח מרחוק מוסיפים עלויות תפעול</li>
 <li>רגולציה לא ודאית מגדילה סיכון</li>
+<li>ייצור סוללות וצריכת חשמל מוסיפים טביעת רגל סביבתית</li>
+<li>היתרון הסביבתי מצטמצם משמעותית בהשוואה לרכבים חשמליים</li>
 </ul>
-<p class="source-ref">ADSL Review, 2023</p>
+<p class="source-ref" style="position:absolute; bottom:10px; left:5px; right:5px; text-align:center; margin:0;">Raghunatha et al., 2023; Engesser et al., 2023; Alverhed et al., 2024</p>
 </div>
 
 </div>
@@ -474,12 +487,14 @@ style: |
 
 <!--
 הערות דובר:
-הסבירו שרחפן חשמלי הוא אכן ירוק יותר מרכב בנזין, אך רק בנפח משלוחים מסוים המצדיק את עלויות ייצור הסוללה ותשתית הטעינה. מחקר הפליטות של Stolaroff מ-2023 מראה שיש לקחת בחשבון את מחזור החיים המלא של המערכת. המעבר: "אך מעבר למספרים ולמדדים הפיזיים, מהן ההשלכות האנושיות והאתיות של שילוב הרובוטים בחברה?"
+הנקודה המרכזית: היתרון הכלכלי והסביבתי אינו אוטומטי. מבחינה סביבתית, Raghunatha et al. מראים שההשוואה חייבת לכלול את הרכב המוחלף. 
+מבחינה כלכלית – השורה התחתונה היא שבטווח הקצר העלויות גבוהות בגלל התשתית והפיתוח, אך במודל הפעלה בקנה מידה רחב (Scale), העלות השולית למשלוח צפויה לרדת דרמטית לעומת שליח אנושי.
+המעבר: "עד עכשיו דיברנו על מספרים. מה עם ההשפעה האנושית?"
 -->
 
 ---
 
-<!-- שקף 6: השלכות אתיות ותעסוקתיות -->
+<!-- שקף 7: השלכות אתיות ותעסוקתיות -->
 
 ## השלכות אתיות ותעסוקתיות
 
@@ -489,17 +504,17 @@ style: |
 
 <div class="card" style="margin-bottom:12px;">
 <h3 style="font-size:0.9em;">⚖️ אחריות משפטית</h3>
-<p style="font-size:0.8em; margin:0;">מי אחראי בתאונה? החברה המפעילה, היצרן, המפעיל מרחוק? המסגרת המשפטית עדיין לא ברורה ברוב המדינות.</p>
+<p style="font-size:0.8em; margin:0;">מי אחראי בתאונה? החברה, היצרן, או המפעיל מרחוק? המסגרת המשפטית עדיין אינה ברורה.</p>
 </div>
 
 <div class="card" style="margin-bottom:12px;">
 <h3 style="font-size:0.9em;">📷 פרטיות ומעקב</h3>
-<p style="font-size:0.8em; margin:0;">רובוטים ורחפנים אוספים תמונות, נתוני מיקום ומידע על התנהגות בציבור ללא הסכמה מפורשת.</p>
+<p style="font-size:0.8em; margin:0;">איסוף מתמיד של תמונות, מיקום והתנהגות במרחב הציבורי מעורר שאלות של הסכמה ופרטיות.</p>
 </div>
 
 <div class="card">
 <h3 style="font-size:0.9em;">♿ נגישות ומרחב ציבורי</h3>
-<p style="font-size:0.8em; margin:0;">רובוטי מדרכה עלולים לחסום נתיבים לאנשים עם מוגבלות, קשישים ועגלות ילדים <span class="source-ref">(Co-design Accessible Public Robots, 2024)</span>.</p>
+<p style="font-size:0.8em; margin:0;">אנשים עם מוגבלויות מדווחים על תחושת ״תחרות״ על מרחב המדרכה וחסימת תשתיות חיוניות <span class="source-ref">(Han et al., 2024)</span>.</p>
 </div>
 
 </div>
@@ -508,10 +523,11 @@ style: |
 
 <div style="background:#1A2540; color:#FFFFFF; padding:22px 24px; border-radius:16px; height:100%; box-sizing:border-box;">
 <h3 style="color:#F5A623; margin-top:0;">👷 תעסוקה: תמונה כפולה</h3>
-<p style="font-size:0.82em; margin-bottom:10px;"><strong style="color:#FBCA6B;">תפקידים שעלולים לפחות:</strong><br>שליחים ברגל, נהגי משלוחים</p>
-<p style="font-size:0.82em; margin-bottom:10px;"><strong style="color:#2AB7B0;">תפקידים שעשויים לצמוח:</strong><br>מפעילי צי, טכנאי תחזוקה, בקרי מערכות</p>
-<blockquote style="border-color:#F5A623; font-size:0.8em; margin-top:12px; background:rgba(255, 157, 0, 0.55);">
-העובדים שיפגעו מהאוטומציה אינם בהכרח אלה שיוכלו לעבור לתפקידים הטכניים החדשים.
+<p style="font-size:0.82em; margin-bottom:10px;"><strong style="color:#FBCA6B;">תפקידים בסיכון:</strong><br>שליחים ברגל, נהגי משלוחים</p>
+<p style="font-size:0.82em; margin-bottom:10px;"><strong style="color:#2AB7B0;">תפקידים בצמיחה:</strong><br>מפעילי צי, טכנאים, בקרי מערכות</p>
+<p class="source-ref" style="margin-top:0; margin-bottom:12px; color:#8B929E;">(WEF Future of Jobs Report, 2023)</p>
+<blockquote style="border-color:#F5A623; font-size:0.8em; margin-top:12px; background:rgba(245,166,35,0.16); color:#FFFFFF;">
+העובדים שייפגעו מהאוטומציה אינם בהכרח אלה שיוכלו לעבור לתפקידים הטכניים החדשים.
 </blockquote>
 </div>
 
@@ -521,14 +537,15 @@ style: |
 
 <!--
 הערות דובר:
-הציגו את הדילמות החברתיות. הדגישו את סוגיית הנגישות – מדרכה היא מרחב ציבורי המיועד קודם כל לבני אדם. שימו לב לפער בין סוגי המשרות שייעלמו לבין המשרות הטכנולוגיות החדשות שייפתחו, פער שמחייב פתרון ממשלתי וחברתי. המעבר: "לאור הניתוח המקיף הזה של יתרונות מול השלכות חברתיות, מהי עמדת הקבוצה שלנו וההמלצות שלה?"
+שימו לב לנקודת הנגישות - הממצא של Han et al. הוא חזק: ב-2019 בפיטסבורג תועד רובוט שחסם גישה לרמפה של כיסאות גלגלים. חברות לרוב מטפלות בזה רק בדיעבד. 
+בנושא התעסוקה: דו"ח הפורום הכלכלי העולמי מראה את פער הכישורים - העובדים הפשוטים שיאבדו עבודה לא יוכלו להפוך בקלות לבקרי רובוטיקה, מה שמחייב פתרון מדיניות. המעבר: "לאור כל הממצאים, מה עמדתנו?"
 -->
 
 ---
 
-<!-- שקף 7: עמדת הקבוצה -->
+<!-- שקף 8: עמדת הקבוצה -->
 
-![bg brightness:0.50](./images/medical_drone.png)
+![bg brightness:0.70](./images/logistics_hub.png)
 
 <div class="hero-panel">
 
@@ -536,14 +553,14 @@ style: |
 
 > משלוחים אוטונומיים הם פתרון מבטיח, אך אינם תחליף מלא לשליחים אנושיים בעתיד הקרוב. יש להטמיע אותם במודל **היברידי, הדרגתי ומפוקח**.
 
-<div style="margin-top:14px; font-size:0.8em; line-height: 1.45;">
+<div style="margin-top:20px; font-size:0.8em; line-height:1.45;">
 
 **ארבע המלצות מרכזיות:**
 
-🔹 **שילוב הדרגתי:** פריסה ראשונית מבוקרת באזורים מוגדרים עם פיקוח אנושי  
-🔹 **מודעות והסברה לציבור:** קמפיינים במדיה ובדפוס להכנת הולכי הרגל ומניעת חיכוך  
-🔹 **רגולציה ברורה:** הסדרת סוגיות של אחריות משפטית, ביטוח, פרטיות ומגבלות שטח  
-🔹 **הגנה תעסוקתית:** הכשרות והסבות מקצועיות לשליחים שייפגעו מתהליכי האוטומציה
+🔹 **שילוב הדרגתי:** פריסה ראשונית באזורים מוגדרים עם פיקוח אנושי  
+🔹 **הסברה ציבורית:** פרסום ברשתות, בדפוס ובשילוט להפחתת חיכוך במרחב הציבורי  
+🔹 **רגולציה ברורה:** אחריות, ביטוח, פרטיות ומגבלות שטח  
+🔹 **הגנה תעסוקתית:** הסבות מקצועיות לשליחים שייפגעו
 
 </div>
 
@@ -551,66 +568,68 @@ style: |
 
 <!--
 הערות דובר:
-הדגישו שהעמדה שלנו אינה חד-ממדית. המודל ההיברידי הוא שילוב של רובוט ואדם. שימו דגש מיוחד על ההמלצה החדשה של הקבוצה: "הסברה ומודעות לציבור". כדי שהשילוב יצליח, אי אפשר להנחית רובוטים ברחובות בהפתעה. קמפיין הסברה דיגיטלי ובדפוס יכין את הציבור פסיכולוגית, ימנע בהלה, יפחית התנכלויות לרובוטים ויבנה אמון. המעבר לשקף הסיכום: "לסיום, נסכם את התובנה המרכזית מהמחקר."
+העמדה אינה "בעד" או "נגד", אלא בעד אימוץ אחראי. המודל ההיברידי: רובוטים יבצעו מסלולים פשוטים וחוזרניים, שליחים אנושיים ימשיכו לטפל במקרים מורכבים, בבניינים ובאינטראקציה עם לקוחות. הכנסת רובוטים למרחב הציבורי חייבת ללוות בהסברה ובפרסום ציבורי, כדי להכין את הציבור ולהפחית חיכוך.
 -->
 
 ---
 
-<!-- שקף 8: סיום -->
+<!-- שקף 9: סיום -->
 
-![bg brightness:0.92](./images/human_centered_autonomous_delivery.png)
+![bg brightness:0.65](./images/human_centered_autonomous_delivery.png)
 
 <div class="hero-panel">
 
 <h2 style="color:#2AB7B0; font-size:0.95em; margin-bottom:6px;">לסיכום</h2>
 
-<h1 style="color:#FBCA6B; font-size:1.9em; line-height:1.3; margin-bottom:24px;">
+<h1 style="color:#FBCA6B; font-size:1.75em; line-height:1.3; margin-bottom:18px;">
 השאלה אינה אם הטכנולוגיה תגיע, אלא כיצד נעצב אותה כך שתשרת את החברה כולה.
 </h1>
 
-<p style="color:#FFFFFF; font-size:0.9em; line-height:1.7; max-width:72%;">
+<p style="color:#FFFFFF; font-size:0.88em; line-height:1.6; margin-bottom:20px;">
 טכנולוגיה מוצלחת אינה נמדדת רק במהירות ובעלות, אלא גם בבטיחות, הוגנות ונגישות.
 </p>
 
-<div style="display:flex; gap:16px; margin-top:32px; flex-wrap:wrap;">
-<span style="background:#2AB7B0; color:#111318; padding:8px 20px; border-radius:24px; font-size:0.78em; font-weight:700;">רגולציה אחראית</span>
-<span style="background:#F5A623; color:#111318; padding:8px 20px; border-radius:24px; font-size:0.78em; font-weight:700;">מודל היברידי</span>
-<span style="background:#3D4451; color:#FFFFFF; padding:8px 20px; border-radius:24px; font-size:0.78em; font-weight:700;">הגנה תעסוקתית</span>
-<span style="background:#1A2540; color:#FBCA6B; padding:8px 20px; border-radius:24px; font-size:0.78em; font-weight:700; border:1px solid #FBCA6B;">הסברה וקבלת הציבור</span>
+<div style="display:flex; gap:14px; flex-wrap:wrap;">
+<span style="background:#2AB7B0; color:#111318; padding:7px 18px; border-radius:24px; font-size:0.76em; font-weight:700;">שילוב הדרגתי</span>
+<span style="background:#F5A623; color:#111318; padding:7px 18px; border-radius:24px; font-size:0.76em; font-weight:700;">רגולציה אחראית</span>
+<span style="background:rgba(255,255,255,0.2); color:#FFFFFF; padding:7px 18px; border-radius:24px; font-size:0.76em; font-weight:700;">הגנה תעסוקתית</span>
+<span style="background:rgba(255,255,255,0.12); color:#FBCA6B; padding:7px 18px; border-radius:24px; font-size:0.76em; font-weight:700; border:1px solid #FBCA6B;">הסברה ציבורית</span>
 </div>
 
 </div>
 
 <!--
 הערות דובר:
-סיימו בצורה רגועה ואסרטיבית. הציגו את המסר כשאלה פתוחה לדיון, לא כמסקנה חתוכה. הדגישו שהצלחת המודל תלויה באינטגרציה שלו עם הציבור, תוך שימת דגש על שילוט והסברה. פתחו לשאלות מהקהל.
+סיימו בצורה רגועה ואסרטיבית. התמונה מאחור מסכמת הכל: אנשים ורובוטים, כולל אדם בכיסא גלגלים, חיים יחד במרחב הציבורי. אפשר לפתוח לשאלות: "מה אתם חושבים? האם הייתם רוצים לראות רובוט מדרכה בשכונה שלכם?"
 -->
 
 ---
 
-<!-- שקף 9: מקורות -->
+<!-- שקף 10: מקורות -->
 
 ## מקורות
 
-<div style="font-size:0.78em; line-height:1.9; color:#3D4451;">
+<div style="font-size:0.75em; line-height:1.8; color:#3D4451;">
 
-1.  **Autonomous last-mile delivery robots: a literature review.** *Alverhed, A. et al.* <br> בסיס לניתוח רובוטי מדרכה, חסמים ורגולציה.
+1.&nbsp;&nbsp; **Alverhed, E. et al. (2024).** *Autonomous last-mile delivery robots: a literature review*
 
-2. **Autonomous Delivery Solutions for Last-Mile Logistics Operations: A Literature Review and Research Agenda** <br> סקירה כוללת של 62 מקורות על פתרונות אוטונומיים.
+2.&nbsp;&nbsp; **Engesser, V. et al. (2023).** *Autonomous Delivery Solutions for Last-Mile Logistics Operations*
 
-3. **Critical assessment of emissions, costs, and time for last-mile goods delivery by drones versus trucks.** *Stolaroff, J.K. et al.* <br> השוואת פליטות, עלות וזמן בין רחפנים לרכבים.
+3.&nbsp;&nbsp; **Raghunatha, A. et al. (2023).** *Critical assessment of emissions, costs, and time for last-mile goods delivery by drones versus trucks*
 
-4. **Emerging Research Topics in Drone Healthcare Delivery.** *Kneeskern, E. et al.*  <br> מקרי בוחן של משלוחים רפואיים ורחפנים.
+4.&nbsp;&nbsp; **Campbell, H.A. et al. (2024).** *Emerging Research Topics in Drone Healthcare Delivery*
 
-5. **Co-design Accessible Public Robots** <br> עיצוב רובוטים נגישים, השפעה על הולכי רגל ואנשים עם מוגבלות.
+5.&nbsp;&nbsp; **Han, H.Z. et al. (2024).** *Co-design Accessible Public Robots*
+
+6.&nbsp;&nbsp; **World Economic Forum (2023).** *The Future of Jobs Report 2023* (השפעת אוטומציה על שוק העבודה ופערי כישורים.)
 
 </div>
 
-<div style="margin-top:20px; background:#ECEEF2; padding:12px 18px; border-radius:10px; font-size:0.74em; color:#8B929E;">
-📋 כל המקורות אקדמיים, פורסמו בשנים 2023–2024, ועברו ביקורת עמיתים.
+<div style="margin-top:18px; background:#ECEEF2; padding:11px 18px; border-radius:10px; font-size:0.74em; color:#8B929E;">
+📋 כל המקורות אקדמיים ועדכניים (פורסמו בשנים 2023–2024) ועברו ביקורת עמיתים, למעט דו"ח ה-WEF המהווה פרסום רשמי.
 </div>
 
 <!--
 הערות דובר:
-שקף זה הוא גיבוי לסוף. לא צריך להציג אותו בפירוט, אלא להראות שהמצגת מבוססת על מחקר אמיתי. אפשר לומר: "אם יש שאלות מפורטות, שמחים לשתף את רשימת המקורות המלאה."
+שקף גיבוי לסוף. לא צריך להציג אותו בפירוט. "אם יש שאלות מפורטות, שמחים לשתף את רשימת המקורות המלאה."
 -->
